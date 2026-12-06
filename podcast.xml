@@ -6,13 +6,31 @@
     <description>An AI-generated educational podcast reviewing recent nephrology papers, in Japanese and English: a Japanese host explains each paper, and an English co-host gives the key points in plain English.</description>
     <copyright>© 2026 Weekly Nephrology AI. All rights reserved.</copyright>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:43:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:33:57 +0000</lastBuildDate>
     <atom:link href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:image href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg"/>
     <image><url>https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg</url><title>Weekly Nephrology AI</title><link>https://weekly-nephrology.github.io/weekly-nephrology-podcast</link></image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+    <item>
+      <title>Weekly Nephrology AI — Weekly Summary 2026-12-07</title>
+      <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Weekly_Nephrology_2026-12-07.html</link>
+      <description>• Iptacopan for IgA nephropathy in East Asian patients, a trial subgroup analysis
+• Belimumab for IgA nephropathy in a retrospective matched real-world cohort
+• Strategies to deliver CKD testing and guideline-directed therapy, a scoping review
+• Baseline serum sodium and new-onset CKD in a Japanese cohort
+• Sex differences in hospitalized patients with hyponatremia, a cohort within a trial
+
+Read the transcript:
+https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Weekly_Nephrology_2026-12-07.html</description>
+      <content:encoded><![CDATA[<ul><li>Iptacopan for IgA nephropathy in East Asian patients, a trial subgroup analysis</li><li>Belimumab for IgA nephropathy in a retrospective matched real-world cohort</li><li>Strategies to deliver CKD testing and guideline-directed therapy, a scoping review</li><li>Baseline serum sodium and new-onset CKD in a Japanese cohort</li><li>Sex differences in hospitalized patients with hyponatremia, a cohort within a trial</li></ul><p><a href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Weekly_Nephrology_2026-12-07.html">Read the transcript</a></p>]]></content:encoded>
+      <enclosure url="https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Weekly_Nephrology_2026-12-07.mp3" length="8526381" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Weekly_Nephrology_2026-12-07.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>17:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Weekly Nephrology AI — Case Reports 2026-12-05</title>
       <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2026-12-05.html</link>
