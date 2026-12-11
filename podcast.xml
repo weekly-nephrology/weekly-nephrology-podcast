@@ -6,13 +6,30 @@
     <description>An AI-generated educational podcast reviewing recent nephrology papers, in Japanese and English: a Japanese host explains each paper, and an English co-host gives the key points in plain English.</description>
     <copyright>© 2026 Weekly Nephrology AI. All rights reserved.</copyright>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:33:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:39:39 +0000</lastBuildDate>
     <atom:link href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:image href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg"/>
     <image><url>https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg</url><title>Weekly Nephrology AI</title><link>https://weekly-nephrology.github.io/weekly-nephrology-podcast</link></image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+    <item>
+      <title>Weekly Nephrology AI — Case Reports 2026-12-12</title>
+      <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2026-12-12.html</link>
+      <description>• Vitamin D breakdown disorder with coexisting primary hyperparathyroidism
+• Complement glomerulopathy improving after a switch between complement inhibitors
+• Acute urate nephropathy and gout flare in alcoholic ketoacidosis
+• Delayed miliary tuberculosis and kidney failure after bladder BCG therapy
+
+Read the transcript:
+https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2026-12-12.html</description>
+      <content:encoded><![CDATA[<ul><li>Vitamin D breakdown disorder with coexisting primary hyperparathyroidism</li><li>Complement glomerulopathy improving after a switch between complement inhibitors</li><li>Acute urate nephropathy and gout flare in alcoholic ketoacidosis</li><li>Delayed miliary tuberculosis and kidney failure after bladder BCG therapy</li></ul><p><a href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2026-12-12.html">Read the transcript</a></p>]]></content:encoded>
+      <enclosure url="https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Nephrology_CaseReports_2026-12-12.mp3" length="10229613" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Nephrology_CaseReports_2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>21:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Weekly Nephrology AI — Deep Read 2026-12-10</title>
       <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_DeepRead_2026-12-10.html</link>
