@@ -6,13 +6,30 @@
     <description>An AI-generated educational podcast reviewing recent nephrology papers, in Japanese and English: a Japanese host explains each paper, and an English co-host gives the key points in plain English.</description>
     <copyright>© 2026 Weekly Nephrology AI. All rights reserved.</copyright>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:34:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:04:41 +0000</lastBuildDate>
     <atom:link href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:image href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg"/>
     <image><url>https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg</url><title>Weekly Nephrology AI</title><link>https://weekly-nephrology.github.io/weekly-nephrology-podcast</link></image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+    <item>
+      <title>Weekly Nephrology AI — Case Reports 2026-12-19</title>
+      <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2026-12-19.html</link>
+      <description>• Gitelman syndrome presenting as recurrent abdominal pain in a teenage girl
+• Rhodococcus peritonitis in peritoneal dialysis managed with catheter preservation
+• RNA testing resolves an uncertain gene variant in an X-linked Alport syndrome family
+• Tacrolimus toxicity after antifungal treatment in a kidney transplant recipient
+
+Read the transcript:
+https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2026-12-19.html</description>
+      <content:encoded><![CDATA[<ul><li>Gitelman syndrome presenting as recurrent abdominal pain in a teenage girl</li><li>Rhodococcus peritonitis in peritoneal dialysis managed with catheter preservation</li><li>RNA testing resolves an uncertain gene variant in an X-linked Alport syndrome family</li><li>Tacrolimus toxicity after antifungal treatment in a kidney transplant recipient</li></ul><p><a href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2026-12-19.html">Read the transcript</a></p>]]></content:encoded>
+      <enclosure url="https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Nephrology_CaseReports_2026-12-19.mp3" length="9249069" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Nephrology_CaseReports_2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>19:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Weekly Nephrology AI — Deep Read 2026-12-17</title>
       <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_DeepRead_2026-12-17.html</link>
