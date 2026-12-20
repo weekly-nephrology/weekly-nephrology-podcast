@@ -6,13 +6,31 @@
     <description>An AI-generated educational podcast reviewing recent nephrology papers, in Japanese and English: a Japanese host explains each paper, and an English co-host gives the key points in plain English.</description>
     <copyright>© 2026 Weekly Nephrology AI. All rights reserved.</copyright>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:04:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:37:01 +0000</lastBuildDate>
     <atom:link href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:image href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg"/>
     <image><url>https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg</url><title>Weekly Nephrology AI</title><link>https://weekly-nephrology.github.io/weekly-nephrology-podcast</link></image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+    <item>
+      <title>Weekly Nephrology AI — Weekly Summary 2026-12-21</title>
+      <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Weekly_Nephrology_2026-12-21.html</link>
+      <description>• A randomized trial of salbutamol, insulin or both for hyperkalemia in the ED
+• Biopsy immune targets and remission in primary FSGS and minimal change disease cohort
+• A European expert position report on kidney endpoints in ANCA vasculitis
+• Proteinuria response targets and long-term kidney outcomes in a lupus nephritis cohort
+• ICU admission and later kidney outcomes in ANCA vasculitis, a retrospective cohort
+
+Read the transcript:
+https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Weekly_Nephrology_2026-12-21.html</description>
+      <content:encoded><![CDATA[<ul><li>A randomized trial of salbutamol, insulin or both for hyperkalemia in the ED</li><li>Biopsy immune targets and remission in primary FSGS and minimal change disease cohort</li><li>A European expert position report on kidney endpoints in ANCA vasculitis</li><li>Proteinuria response targets and long-term kidney outcomes in a lupus nephritis cohort</li><li>ICU admission and later kidney outcomes in ANCA vasculitis, a retrospective cohort</li></ul><p><a href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Weekly_Nephrology_2026-12-21.html">Read the transcript</a></p>]]></content:encoded>
+      <enclosure url="https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Weekly_Nephrology_2026-12-21.mp3" length="8127213" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Weekly_Nephrology_2026-12-21.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>16:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Weekly Nephrology AI — Case Reports 2026-12-19</title>
       <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2026-12-19.html</link>
