@@ -4,15 +4,32 @@
     <title>Weekly Nephrology AI</title>
     <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast</link>
     <description>An AI-generated educational podcast reviewing recent nephrology papers, in Japanese and English: a Japanese host explains each paper, and an English co-host gives the key points in plain English.</description>
-    <copyright>© 2026 Weekly Nephrology AI. All rights reserved.</copyright>
+    <copyright>© 2027 Weekly Nephrology AI. All rights reserved.</copyright>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:34:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:42:39 +0000</lastBuildDate>
     <atom:link href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:image href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg"/>
     <image><url>https://weekly-nephrology.github.io/weekly-nephrology-podcast/podcast_cover.jpg</url><title>Weekly Nephrology AI</title><link>https://weekly-nephrology.github.io/weekly-nephrology-podcast</link></image>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+    <item>
+      <title>Weekly Nephrology AI — Case Reports 2027-01-02</title>
+      <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2027-01-02.html</link>
+      <description>• Intravascular lymphoma in the kidneys mimicking recurrent pyelonephritis
+• Atypical HUS after childbirth with previously undiagnosed IgA nephropathy
+• Pure red cell aplasia after kidney transplant with suspected mycophenolate toxicity
+• Bloody peritonitis on peritoneal dialysis from an initially misidentified bacterium
+
+Read the transcript:
+https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2027-01-02.html</description>
+      <content:encoded><![CDATA[<ul><li>Intravascular lymphoma in the kidneys mimicking recurrent pyelonephritis</li><li>Atypical HUS after childbirth with previously undiagnosed IgA nephropathy</li><li>Pure red cell aplasia after kidney transplant with suspected mycophenolate toxicity</li><li>Bloody peritonitis on peritoneal dialysis from an initially misidentified bacterium</li></ul><p><a href="https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_CaseReports_2027-01-02.html">Read the transcript</a></p>]]></content:encoded>
+      <enclosure url="https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Nephrology_CaseReports_2027-01-02.mp3" length="9962541" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://weekly-nephrology.github.io/weekly-nephrology-podcast/audio/Nephrology_CaseReports_2027-01-02.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0900</pubDate>
+      <itunes:duration>20:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Weekly Nephrology AI — Deep Read 2026-12-31</title>
       <link>https://weekly-nephrology.github.io/weekly-nephrology-podcast/script/Nephrology_DeepRead_2026-12-31.html</link>
